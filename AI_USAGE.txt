@@ -1,0 +1,9 @@
+AI assistance was used during the development of this project as a coding and documentation support tool.
+
+AI assistance helped plan and organise parts of the brain-tumour segmentation pipeline. It was used to support implementation and debugging of Python and PyTorch code, including the 3D U-Net model, data preprocessing, NIfTI handling, MRI channel and label geometry checks, brain cropping, normalisation, patch sampling, and caching.
+
+AI assistance also supported parts of the training and validation workflow, including loss functions, experiment configuration, uniform and tumour-aware sampling, sliding-window inference with overlapping-window blending, evaluation metrics, and visualisation. It was also used to help structure and explain parts of the Jupyter notebook and to prepare project documentation, comments, tables, and report text.
+
+AI-generated suggestions and code were reviewed and adapted rather than accepted without checking. The code and models were run and tested as part of the project. Decisions about the experimental setup, parameter choices, sampling strategies, post-processing, evaluation procedures, and final pipeline were made through project work and analysis. The results and limitations were reviewed and interpreted for the final report.
+
+This statement describes the role of AI as a development aid for implementation, debugging, and documentation. The project’s experiments, results, and conclusions remain the responsibility of the project author.
